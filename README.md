@@ -61,40 +61,6 @@ Welcome to **FoodFusion**, an online food ordering platform that blends traditio
 
  2. Open `index.html` in your browser to explore the site.
 
-## How to Contribute
-
-Feel free to fork the repository and make changes. You can also raise issues or suggest features to improve the platform.
-
- ## <h2 style="font-size:3rem;">Our Contributors <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Red%20Heart.png" alt="Red Heart" width="40" height="40" /></h2>
-  <h3>Thank you for contributing to our repository</h3>
-<a href="https://github.com/rutikakengal/FoodFusion-Online-Food-Ordering-Web/graphs/contributors">
-<img src="https://contributors-img.web.app/image?repo=rutikakengal/FoodFusion-Online-Food-Ordering-Web"/>
-
-
-## Show Your Support
-
-If you like this project, please consider giving it a ⭐️ on [GitHub](https://github.com/rutikakengal/FoodFusion-Online-Food-Ordering-Web).
-
-<!--line-->
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
-
-## Stargazers ❤️
-<div align='left'>
-
-[![Stargazers repo roster for @rutikakengal/FoodFusion-Online-Food-Ordering-Web](https://reporoster.com/stars/dark/rutikakengal/FoodFusion-Online-Food-Ordering-Web)](https://github.com/rutikakengal/FoodFusion-Online-Food-Ordering-Web/stargazers)
-
-
-</div>
-
-## Forkers ❤️
-
-[![Forkers repo roster for @rutikakengal/FoodFusion-Online-Food-Ordering-Web](https://reporoster.com/forks/dark/rutikakengal/FoodFusion-Online-Food-Ordering-Web)](https://github.com/rutikakengal/FoodFusion-Online-Food-Ordering-Web/network/members)
-
-
-<!--line-->
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
 
 
 
