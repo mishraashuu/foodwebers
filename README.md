@@ -35,13 +35,3 @@ Welcome to **FoodFusion**, an online food ordering platform that blends traditio
  2. Open `index.html` in your browser to explore the site.
 
 
-
-
-
-
-
-## Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in)
-- [GitHub](https://github.com/rutikakengal)  
-
